@@ -52,11 +52,6 @@ Working on something **AI‑powered** (because why not?), experimenting with ide
 - **CodeChef 3★ (1711)** — Handle: *ashu_it_is*
 - **Total Problems Solved:** 1500+
 
-### 📈 LeetCode Stats
-![LeetCode Stats](https://leetcard.jacoblin.cool/ashu_wass_up?theme=dark&font=Baloo%202&ext=contest)
-
-### 💥 Codeforces Stats
-![Codeforces Stats](https://codeforces-readme-stats.vercel.app/api/card?username=Steve_sup&theme=react)
 
 ## 📊 GitHub Stats
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bug-protocol&show_icons=true&theme=radical)
